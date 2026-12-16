@@ -88,8 +88,10 @@ namespace ArdeshirV.Tools
                         return titleAttribute.Title;
                 }
 
-                return Path.GetFileNameWithoutExtension(
-                	m_asmExcuting.CodeBase);
+                string location = m_asmExcuting.Location;
+                return string.IsNullOrEmpty(location)
+                    ? m_asmExcuting.GetName().Name
+                    : Path.GetFileNameWithoutExtension(location);
             }
         }
         //---------------------------------------------------------------------

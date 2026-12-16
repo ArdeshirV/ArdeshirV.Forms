@@ -1,3 +1,3 @@
 #!/bin/sh
-# Run TestForms in Mono
-mono ./"Test ArdeshirV.Forms\bin\Debug\ArdeshirV.TestForms.exe"
+# Run the TestForms demo
+dotnet run --project "Test ArdeshirV.Forms/TestForms.csproj"

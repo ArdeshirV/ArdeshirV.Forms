@@ -1,140 +1,45 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="2.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+<Project Sdk="Microsoft.NET.Sdk">
+
   <PropertyGroup>
-    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
-    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{7E830E6D-B5CC-40A3-9941-F2BEE42CD491}</ProjectGuid>
-    <OutputType>Library</OutputType>
-    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
     <RootNamespace>ArdeshirV.Forms</RootNamespace>
     <AssemblyName>ArdeshirV.Forms</AssemblyName>
-    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
-    <FileAlignment>512</FileAlignment>
-    <TargetFrameworkProfile />
-    <NoWin32Manifest>False</NoWin32Manifest>
-    <SignAssembly>True</SignAssembly>
-    <DelaySign>False</DelaySign>
-    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
-    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
-    <NoStdLib>False</NoStdLib>
-    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
-    <IntermediateOutputPath>obj\$(Configuration)\</IntermediateOutputPath>
-    <RunCodeAnalysis>False</RunCodeAnalysis>
-    <SourceAnalysisOverrideSettingsFile>C:\Users\asha\AppData\Roaming\ICSharpCode/SharpDevelop4\Settings.SourceAnalysis</SourceAnalysisOverrideSettingsFile>
-    <AssemblyOriginatorKeyFile>ArdeshirV.Forms.pfx</AssemblyOriginatorKeyFile>
-    <AssemblyOriginatorKeyMode>File</AssemblyOriginatorKeyMode>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591;8981</NoWarn>
+
+    <PackageId>ArdeshirV.Forms</PackageId>
+    <Version>5.0.0</Version>
+    <Authors>ArdeshirV</Authors>
+    <Company>ArdeshirV</Company>
+    <AssemblyTitle>ArdeshirV.Forms</AssemblyTitle>
+    <Product>ArdeshirV.Forms</Product>
+    <Copyright>Copyright © 2002-2026 ArdeshirV@protonmail.com, Licensed under LGPLv3+</Copyright>
+    <Description>Everyday Windows Forms components: gradient-fading FormBase, About box, error handler, input box, message box, splash screen and image combo box.</Description>
+    <PackageLicenseExpression>LGPL-3.0-or-later</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/ArdeshirV/ArdeshirV.Forms</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ArdeshirV/ArdeshirV.Forms</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>winforms;windowsforms;form;aboutbox;inputbox;messagebox;splashscreen;errorhandler</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>ArdeshirV.Forms.Logo.png</PackageIcon>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
   </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <DebugSymbols>true</DebugSymbols>
-    <DebugType>Full</DebugType>
-    <Optimize>True</Optimize>
-    <OutputPath>bin\Debug\</OutputPath>
-    <DefineConstants>DEBUG;TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <DebugType>PdbOnly</DebugType>
-    <Optimize>True</Optimize>
-    <OutputPath>bin\Release\</OutputPath>
-    <DefineConstants>TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
-    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
-    <BaseIntermediateOutputPath>obj\</BaseIntermediateOutputPath>
-    <StartAction>Project</StartAction>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
-    <BaseAddress>4194304</BaseAddress>
-    <RegisterForComInterop>False</RegisterForComInterop>
-    <GenerateSerializationAssemblies>Auto</GenerateSerializationAssemblies>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
-    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
-    <BaseIntermediateOutputPath>obj\</BaseIntermediateOutputPath>
-    <StartAction>Project</StartAction>
-  </PropertyGroup>
+
   <ItemGroup>
-    <Reference Include="System" />
-    <Reference Include="System.Drawing" />
-    <Reference Include="System.Windows.Forms" />
+    <Compile Include="..\ArdeshirV.Tools.QrCode\*.cs" Link="QrCode\%(Filename)%(Extension)" />
+    <Compile Include="..\ArdeshirV.Tools.QrCode\Properties\Resources.Designer.cs" Link="QrCode\Properties\Resources.Designer.cs" />
+    <EmbeddedResource Include="..\ArdeshirV.Tools.QrCode\Properties\Resources.resx"
+                      LogicalName="ArdeshirV.Tools.QrCode.Properties.Resources.resources"
+                      Link="QrCode\Properties\Resources.resx" />
   </ItemGroup>
+
   <ItemGroup>
-    <Compile Include="AssemblyAttributeAccessors.cs" />
-    <Compile Include="GlobalResources.cs" />
-    <Compile Include="ComboBoxImage.cs" />
-    <Compile Include="FormAboutData.cs" />
-    <Compile Include="FormInput.cs" />
-    <Compile Include="FormInput.Designer.cs">
-      <DependentUpon>FormInput.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FormMessage.cs" />
-    <Compile Include="FormMessage.Designer.cs">
-      <DependentUpon>FormMessage.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="FormAbout.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FormErrorHandler.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FormBase.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FormSplash.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FormSplash.Designer.cs">
-      <DependentUpon>FormSplash.cs</DependentUpon>
-    </Compile>
-    <EmbeddedResource Include="FormAbout.resx">
-      <DependentUpon>FormAbout.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FormBase.resx">
-      <DependentUpon>FormBase.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FormErrorHandler.resx">
-      <DependentUpon>FormErrorHandler.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FormInput.resx">
-      <DependentUpon>FormInput.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FormMessage.resx">
-      <DependentUpon>FormMessage.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Properties\Resources.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
-      <SubType>Designer</SubType>
-    </EmbeddedResource>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-      <DesignTime>True</DesignTime>
-    </Compile>
-    <EmbeddedResource Include="FormSplash.resx">
-      <DependentUpon>FormSplash.cs</DependentUpon>
-    </EmbeddedResource>
-    <None Include="app.config" />
+    <None Include="..\README.md" Pack="true" PackagePath="\" Link="README.md" />
+    <None Include="resources\ArdeshirV.Forms.Logo.png" Pack="true" PackagePath="\" Link="ArdeshirV.Forms.Logo.png" />
   </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\ArdeshirV.Tools.QrCode\ArdeshirV.Tools.QrCode.csproj">
-      <Project>{39a1b686-75a9-4189-a328-51c96bb4b6eb}</Project>
-      <Name>ArdeshirV.Tools.QrCode</Name>
-    </ProjectReference>
-  </ItemGroup>
-  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
-       Other similar extension points exist, see Microsoft.Common.targets.
-  <Target Name="BeforeBuild">
-  </Target>
-  <Target Name="AfterBuild">
-  </Target>
-  -->
+
 </Project>

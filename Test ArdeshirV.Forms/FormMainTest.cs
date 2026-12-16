@@ -6,7 +6,6 @@ using System.Drawing;
 using ArdeshirV.Forms;
 using ArdeshirV.Tools;
 using System.Windows.Forms;
-using res = ArdeshirV.Forms.Properties;
 using ArdeshirV.Applications.TestForms;
 using ArdeshirV.Applications.TestForms.Properties;
 

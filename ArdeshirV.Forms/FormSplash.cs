@@ -102,6 +102,7 @@ namespace ArdeshirV.Forms
         /// <param name="formOwner">Owner form</param>
         /// <param name="imgSplashImage">Image on the splash form</param>
         /// <param name="Delay">Delay time in miliseconds that splash form is present</param>
+        /// <param name="fsp">Optional callback that receives the splash progress bar</param>
         /// <returns>Reference to created splash form</returns>
         public static FormSplash Show(Form formOwner, Image imgSplashImage,
                                       int Delay, FormSplashWndProcess fsp)

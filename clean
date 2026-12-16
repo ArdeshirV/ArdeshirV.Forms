@@ -1,8 +1,5 @@
 #!/bin/sh
-# Clean directory before update git
-rm -R "ArdeshirV.Forms\bin"
-rm -R "ArdeshirV.Forms\obj"
-rm -R "Test ArdeshirV.Forms\bin"
-rm -R "Test ArdeshirV.Forms\obj"
-rm -R "ArdeshirV.Utility.QrCode\bin"
-rm -R "ArdeshirV.Utility.QrCode\obj"
+# Remove build output from all projects
+rm -rf ArdeshirV.Forms/bin ArdeshirV.Forms/obj
+rm -rf "Test ArdeshirV.Forms/bin" "Test ArdeshirV.Forms/obj"
+rm -rf ArdeshirV.Tools.QrCode/bin ArdeshirV.Tools.QrCode/obj

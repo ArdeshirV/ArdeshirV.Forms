@@ -14,7 +14,7 @@ using System.ComponentModel;
 using System.Collections.Generic;
 using ArdeshirV.Forms.Properties;
 using ArdeshirV.Tools.QrCode;
-using qr=ArdeshirV.Tools.QrCode;
+using QR = ArdeshirV.Tools.QrCode;
 
 #endregion
 //-----------------------------------------------------------------------------------
@@ -339,9 +339,9 @@ namespace ArdeshirV.Forms
 			_licenses.Add(aaa.AssemblyProduct, new License("LGPLv3+", Resources.LGPL_LICENSE, Resources.LGPLv3));
 			_credits.Add(aaa.AssemblyProduct, new Credit[] { DefaultCreditList.GetItem("ArdeshirV.Forms") });
 			
-			aaa = new AssemblyAttributeAccessors(qr.QrCode.Ecc.High);
-			_copyrights.Add(aaa.AssemblyProduct, new Copyright(qr.QrCode.Ecc.High, qr.Res.Logo));
-			_licenses.Add(aaa.AssemblyProduct, new License("MIT", qr.Res.License, qr.Res.LicenseLogo));
+			aaa = new AssemblyAttributeAccessors(QR.QrCode.Ecc.High);
+			_copyrights.Add(aaa.AssemblyProduct, new Copyright(QR.QrCode.Ecc.High, QR.Res.Logo));
+			_licenses.Add(aaa.AssemblyProduct, new License("MIT", QR.Res.License, QR.Res.LicenseLogo));
 			_credits.Add(aaa.AssemblyProduct, new Credit[] {
 			             	DefaultCreditList.GetItem("ArdeshirV.Tools.QrCode"),
 			             	DefaultCreditList.GetItem("Manuel Bleichenbacher"),
