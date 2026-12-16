@@ -126,7 +126,7 @@ namespace ArdeshirV.Forms
 				form.Height = intMinHeight;
 			form.Width += 30;
 			form.Height += 10;
-			return form.ShowDialog(FormOwner);
+			return (FormOwner == null)? form.ShowDialog(): form.ShowDialog(FormOwner);
 		}
 		//-------------------------------------------------------------------------------
 		private void SetIcon(MessageBoxIcon icon) 

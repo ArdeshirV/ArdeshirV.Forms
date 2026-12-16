@@ -109,7 +109,10 @@ namespace ArdeshirV.Forms
 	            	linkLabelWebSite.Text = m_strLink;
 			}
 
-            ShowDialog(wOwner);
+            if(wOwner != null)
+                ShowDialog(wOwner);
+            else
+                ShowDialog();
 		}
 
 		#endregion

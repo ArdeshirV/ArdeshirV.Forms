@@ -2,22 +2,23 @@
 
 [![NuGet](https://img.shields.io/nuget/v/ArdeshirV.Forms.svg)](https://www.nuget.org/packages/ArdeshirV.Forms)
 [![License: LGPL-3.0-or-later](https://img.shields.io/badge/license-LGPL--3.0--or--later-blue.svg)](https://github.com/ArdeshirV/ArdeshirV.Forms/blob/master/LICENSE)
+[![.NET](https://img.shields.io/badge/.NET-8.0-512BD4.svg)](https://dotnet.microsoft.com/)
 
-`ArdeshirV.Forms` is a collection of ready-to-use Windows Forms components for .NET:
+`ArdeshirV.Forms` is a collection of ready-to-use **Windows Forms** components for .NET:
 
-- **`FormBase`** — base form with gradient backgrounds, inactive-state colors, fade-in/fade-out, mouse-drag moving, animated shrinking and splash integration.
-- **`FormAbout`** — tabbed About box with Copyright, Credits, Donation (cryptocurrency addresses with QR codes) and License tabs.
-- **`FormErrorHandler`** — error dialog with stack trace, expand/collapse, copy, inner exception navigation and issue-report link.
-- **`FormMessage`** — customizable replacement for `MessageBox.Show`.
-- **`FormInput`** — input dialog with optional validation callback.
-- **`FormSplash`** — splash screen with timed close or progress callback.
-- **`ComboBoxImage`** — owner-drawn `ComboBox` with images for items.
-- **`GlobalResouces`**, `DefaultDonationList`, `DefaultCreditList` — built-in logos, license texts, cryptocurrency logos and default donation/credit data.
-- **`ArdeshirV.Tools.QrCode`** — QR Code generator embedded in the package (same assembly, `ArdeshirV.Tools.QrCode` namespace).
+- 🎨 **`FormBase`** — extended base form with gradient backgrounds, inactive-state colors, fade-in/fade-out, drag-to-move, animated shrinking and splash integration.
+- ℹ️ **`FormAbout`** — tabbed About box with Copyright, Credits, Donation (cryptocurrency addresses with QR codes) and License tabs.
+- 🚨 **`FormErrorHandler`** — error dialog with stack trace, expand/collapse, copy, inner-exception navigation and issue-report link.
+- 💬 **`FormMessage`** — customizable replacement for `MessageBox.Show`.
+- ⌨️ **`FormInput`** — input dialog with optional validation callback.
+- ⏳ **`FormSplash`** — splash screen with timed close or progress callback.
+- 🖼️ **`ComboBoxImage`** — owner-drawn `ComboBox` displaying images for items.
+- 🗂️ **`GlobalResouces`**, `DefaultDonationList`, `DefaultCreditList` — built-in logos, license texts, cryptocurrency logos and default donation/credit data.
+- 🔳 **`ArdeshirV.Tools.QrCode`** — QR Code generator embedded in the package (same assembly, `ArdeshirV.Tools.QrCode` namespace).
 
-> Requires **Windows** and a project targeting `net8.0-windows` (or later) with `<UseWindowsForms>true</UseWindowsForms>`.
+> ⚠️ Requires **Windows** and a project targeting `net8.0-windows` (or later) with `<UseWindowsForms>true</UseWindowsForms>`.
 
-## Installation
+## 📦 Installation
 
 ### .NET 10 CLI
 
@@ -41,7 +42,7 @@ Install-Package ArdeshirV.Forms
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="ArdeshirV.Forms" Version="5.0.0" />
+  <PackageReference Include="ArdeshirV.Forms" Version="5.0.1" />
 </ItemGroup>
 ```
 
@@ -54,23 +55,7 @@ Your project must enable Windows Forms:
 </PropertyGroup>
 ```
 
-## Screenshots - Test ArdeshirV.Forms components in Windows Forms:
-
-| Component | Preview |
-| --- | --- |
-| `FormBase` | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestArdeshirVFormsInitial.png" width="320" alt="FormBase"> |
-| About — Copyright | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormCopyright.png" width="320" alt="FormAbout Copyright"> |
-| About — Credits | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormCredits.png" width="320" alt="FormAbout Credits"> |
-| About — Donation | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormDonation.png" width="320" alt="FormAbout Donation"> |
-| About — License | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormLicense.png" width="320" alt="FormAbout License"> |
-| `FormErrorHandler` | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormErrorHandler.png" width="320" alt="FormErrorHandler"> |
-| `FormMessage` | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormMessageTestForm.png" width="320" alt="FormMessage"> |
-| `FormInput` validation | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormInputTestFormWithWrongInput.png" width="320" alt="FormInput"> |
-| `FormSplash` | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormSplashTestForm.png" width="320" alt="FormSplash"> |
-| Shrink horizontally | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestArdeshirVFormsShrinkHorizontally.png" width="320" alt="Shrink"> |
-| Fade out | <img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestArdeshirVFormFadeOut.png" width="320" alt="Fade out"> |
-
-## Quick start: `FormBase`
+## 🚀 Quick start: `FormBase`
 
 Inherit your form from `ArdeshirV.Forms.FormBase` instead of `System.Windows.Forms.Form`:
 
@@ -98,6 +83,18 @@ public class MainForm : FormBase
     }
 }
 ```
+
+> 📌 `inherit_from_FormBase` vs `inherit_from_Form` and the Visual Studio designer:
+
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/inherit_from_Form.png" width="360" alt="Inherit from Form">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/inherit_from_FormBase.png" width="360" alt="Inherit from FormBase">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/inherit_from_Form_form.png" width="360" alt="Form designer">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/inherit_from_FormBase_form.png" width="360" alt="FormBase designer">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/inherit_from_FormBaseLime_Code.png" width="360" alt="FormBase lime code">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/inherit_from_FormBase_Properties.png" width="360" alt="FormBase properties">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/inherit_from_FormFireActive_form.png" width="360" alt="FormBase active gradient">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/inherit_from_FormFireInActive_form.png" width="360" alt="FormBase inactive gradient">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/inherit_from_FormFireInActive_form_Properties.png" width="360" alt="FormBase inactive properties">
 
 Useful `FormBase` members:
 
@@ -136,7 +133,32 @@ form.AddSpecialMouseEvent(form);
 form.RemoveSpecialMouseEvent(form);
 ```
 
-### Splash image on a `FormBase`
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestArdeshirVFormsInitial.png" width="320" alt="FormBase initial">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestArdeshirVFormsVariables.png" width="420" alt="FormBase size variables">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestForms001.png" width="420" alt="TestForms">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestForm_References.png" width="280" alt="TestForms references">
+
+### ✂️ Shrinking and fading
+
+```csharp
+private void ButtonShrinkWidth_Click(object sender, EventArgs e)
+{
+    ShrinkWidthByTime(Width - 150);
+}
+
+private void ButtonShrinkHeight_Click(object sender, EventArgs e)
+{
+    ShrinkHeightByTime(Height - 100);
+}
+```
+
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormShrinkCode.png" width="420" alt="Form shrink code">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/ShrinkCode.png" width="420" alt="Shrink code">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestArdeshirVFormsShrinkHorizontally.png" width="280" alt="Shrinking horizontally">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestArdeshirVFormsShrinkHorizontallyFinished.png" width="220" alt="Shrink finished">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/TestArdeshirVFormFadeOut.png" width="300" alt="Fade out">
+
+### ⏳ Splash image on a `FormBase`
 
 ```csharp
 public MainForm()
@@ -146,9 +168,7 @@ public MainForm()
 }
 ```
 
-<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormSplashTestForm.png" width="360" alt="Splash screen">
-
-## `FormMessage`
+## 💬 `FormMessage`
 
 Drop-in styled replacement for `MessageBox`:
 
@@ -177,9 +197,11 @@ FormMessage.Show(this, "Operation completed.", "Status");
 FormMessage.Show(this, "Retry?", "Error", MessageBoxButtons.RetryCancel);
 ```
 
-Supported buttons follow `MessageBoxButtons`: `OK`, `OKCancel`, `YesNo`, `YesNoCancel`, `RetryCancel`, `AbortRetryIgnore`.
+Supported buttons follow `MessageBoxButtons`: `OK`, `OKCancel`, `YesNo`, `YesNoCancel`, `RetryCancel`, `AbortRetryIgnore`. Supported icons: `None`, `Information`, `Error`, `Warning`, `Question`.
 
-## `FormInput`
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormMessageTestForm.png" width="360" alt="FormMessage">
+
+## ⌨️ `FormInput`
 
 Simple input:
 
@@ -222,7 +244,10 @@ if (FormInput.Show(this,
 
 The validation callback runs when **OK** is clicked. On failure the error is shown under the text box and the dialog stays open.
 
-## `FormErrorHandler`
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormInputCode.png" width="420" alt="FormInput code">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormInputTestFormWithWrongInput.png" width="360" alt="FormInput validation error">
+
+## 🚨 `FormErrorHandler`
 
 Show an unexpected exception with stack trace, Copy, More/Less, Inner Error and an optional report link:
 
@@ -258,7 +283,10 @@ AppDomain.CurrentDomain.UnhandledException += (sender, e) =>
     FormErrorHandler.Show(activeForm, e.ExceptionObject as Exception);
 ```
 
-## `FormAbout`
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormErrorHandler.png" width="380" alt="FormErrorHandler">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormErrorHandlerCode.png" width="400" alt="FormErrorHandler code">
+
+## ℹ️ `FormAbout`
 
 The About box supports multiple components, each with its own copyright, credits, licenses and donations. The donation tab can generate QR codes for addresses, copy addresses/QR images and save QR images.
 
@@ -319,7 +347,9 @@ private void ShowAbout()
 }
 ```
 
-### Explicit copyright metadata
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutShowCode.png" width="420" alt="FormAbout show code">
+
+### ©️ Copyright tab
 
 ```csharp
 var copyright = new Copyright(
@@ -335,7 +365,27 @@ var data = new FormAboutData(this, new[] { copyright }, null, null, null,
 FormAbout.Show(data);
 ```
 
-### Custom donation list
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutCopyrightCode.png" width="420" alt="FormAbout copyright code">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormCopyright.png" width="380" alt="FormAbout copyright tab">
+
+### 👥 Credits tab
+
+```csharp
+var credits = new[]
+{
+    new Credits(Application.ProductName, new[]
+    {
+        new Credit("ArdeshirV", "Founder and developer of ArdeshirV.Forms.", logo),
+        new Credit("My Team", "Developed and tested the application.", teamLogo)
+    })
+};
+```
+
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutCreditsCode.png" width="420" alt="FormAbout credits code">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormCredits.png" width="380" alt="FormAbout credits tab">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormCredits2.png" width="380" alt="FormAbout credits tab 2">
+
+### 💰 Donation tab
 
 ```csharp
 var donation = new Donation(
@@ -355,7 +405,10 @@ foreach (string currency in GlobalResouces.CurrencyLogos.NamesList)
 var logo = GlobalResouces.CurrencyLogos.GetItemByName("Bitcoin");
 ```
 
-### Built-in license resources
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutDonationCode.png" width="420" alt="FormAbout donation code">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormDonation.png" width="380" alt="FormAbout donation tab">
+
+### 📜 License tab
 
 ```csharp
 string lgpl = GlobalResouces.Licenses.LGPLLicense;
@@ -368,13 +421,16 @@ string mit = GlobalResouces.Licenses.MITLicense;
 Image mitLogo = GlobalResouces.Licenses.MITLicenseLogo;
 ```
 
-### Using `FormAbout` from the Designer
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutLicensesCode.png" width="420" alt="FormAbout licenses code">
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormLicense.png" width="380" alt="FormAbout license tab">
+
+### 🧭 Using `FormAbout` from the Designer
 
 1. Inherit the form from `FormBase`.
 2. Use a button click handler that builds `FormAboutData` and calls `FormAbout.Show(data)`.
-3. `FormAbout` reads `AssemblyTitle`, `AssemblyProduct`, `AssemblyVersion`, `AssemblyCompany`, `AssemblyCopyright` and `AssemblyDescription` from the owning application’s project/assembly metadata for the default copyright entry.
+3. `FormAbout` reads `AssemblyTitle`, `AssemblyProduct`, `AssemblyVersion`, `AssemblyCompany`, `AssemblyCopyright` and `AssemblyDescription` from the owning application's project/assembly metadata for the default copyright entry.
 
-## `FormSplash`
+## ⏳ `FormSplash`
 
 Timed splash screen (default 3000 ms):
 
@@ -408,7 +464,9 @@ splash.SplashEnd += (s, e) =>
 
 The splash image is sized to its native dimensions; when a progress callback is supplied the progress bar is added below the image.
 
-## `ComboBoxImage`
+<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormSplashTestForm.png" width="360" alt="FormSplash">
+
+## 🖼️ `ComboBoxImage`
 
 ```csharp
 using System.Drawing;
@@ -433,7 +491,7 @@ this.Controls.Add(combo);
 
 The item text is used as the image key in `Images`. The combo box is owner-drawn with `DropDownList` style.
 
-## QR Code generation
+## 🔳 QR Code generation
 
 The QR generator is compiled into the `ArdeshirV.Forms` assembly under the `ArdeshirV.Tools.QrCode` namespace. Generate and save a QR image:
 
@@ -448,10 +506,10 @@ bitmap.Save("qr.png", ImageFormat.Png);
 
 `FormAbout` uses this library automatically to render donation QR codes.
 
-## Custom icons and resources
+## 🎨 Custom icons and resources
 
 ```csharp
-// GlobalResource has built-in component logos and author photos
+// GlobalResouces has built-in component logos and author photos
 Image formsLogo = GlobalResouces.ComponentsLogos.ArdeshirVFormsLogo;
 Image qrLogo = GlobalResouces.ComponentsLogos.QrCodeLogo;
 Image ardeshirV = GlobalResouces.AuthorsPhotos.ArdeshirV;
@@ -468,13 +526,28 @@ Typical Designer configuration for a `FormBase`:
 - Use `AddSpecialMouseEvent(this)` when child controls should also drag the form.
 - Use `FollowParentFormBase = true` so child forms inherit the parent `FormBase` styling.
 
-## Build from source
+## 🧱 Project layout
 
-Requirements: .NET SDK and Windows for running WinForms apps. Building on Linux/macOS is possible with Windows targeting enabled.
+```text
+ArdeshirV.Forms/
+├─ ArdeshirV.Forms/               # Main WinForms library (NuGet package)
+├─ ArdeshirV.Tools.QrCode/        # QR Code generator sources (submodule, compiled into ArdeshirV.Forms)
+├─ Test ArdeshirV.Forms/          # Demo WinForms application
+├─ Tests/                         # xUnit tests for QR generator and Extractor
+├─ Images/                        # Screenshots used in this README
+├─ ArdeshirV.Forms.sln
+└─ README.md
+```
+
+## 🛠️ Build from source
+
+Requirements: .NET 8 SDK or later. Building on Linux/macOS is possible with Windows targeting enabled; running WinForms applications requires Windows.
 
 ```bash
 git submodule update --init --recursive
-dotnet build ArdeshirV.Forms.sln
+dotnet restore ArdeshirV.Forms.sln
+dotnet build ArdeshirV.Forms.sln -c Release
+dotnet test Tests/Tests.csproj -c Release
 ```
 
 Create the NuGet package:
@@ -486,12 +559,12 @@ dotnet pack ArdeshirV.Forms/ArdeshirV.Forms.csproj -c Release -o ./artifacts
 Publish to NuGet:
 
 ```bash
-dotnet nuget push ./artifacts/ArdeshirV.Forms.5.0.0.nupkg \
+dotnet nuget push ./artifacts/ArdeshirV.Forms.5.0.1.nupkg \
   --api-key <NUGET_API_KEY> \
   --source https://api.nuget.org/v3/index.json
 ```
 
-A GitHub Actions workflow is included at `.github/workflows/publish.yml`. Pushing a tag such as `v5.0.0` and configuring the `NUGET_API_KEY` repository secret builds, packs and publishes the package automatically.
+A GitHub Actions workflow is included at `.github/workflows/publish.yml`. Pushing a tag such as `v5.0.1` and configuring the `NUGET_API_KEY` repository secret restores, builds, tests, packs and publishes the package automatically.
 
 Run the demo application on Windows:
 
@@ -499,31 +572,6 @@ Run the demo application on Windows:
 dotnet run --project "Test ArdeshirV.Forms/TestForms.csproj"
 ```
 
-## Project layout
-
-```text
-ArdeshirV.Forms/
-├─ ArdeshirV.Forms/               # Main WinForms library (NuGet package)
-├─ ArdeshirV.Tools.QrCode/        # QR Code generator sources (submodule, compiled into ArdeshirV.Forms)
-├─ Test ArdeshirV.Forms/          # Demo application
-├─ Images/                        # Screenshots used in this README
-├─ ArdeshirV.Forms.sln
-└─ README.md
-```
-
-## License
+## 📄 License
 
 `ArdeshirV.Forms` is licensed under **LGPL-3.0-or-later**. `ArdeshirV.Tools.QrCode` is licensed under **MIT**. See [LICENSE](https://github.com/ArdeshirV/ArdeshirV.Forms/blob/master/LICENSE) and `ArdeshirV.Tools.QrCode/LICENSE` for details.
-## [ArdeshirV.Forms](https://github.com/ArdeshirV/ArdeshirV.Forms) is a customized version of everyday Windows .NET forms, such as About Box, Error Handler, Splash Screen, and my base Windows form with many fantastic special abilities.
-
-### Describtion
-The 'ArdeshirV.Forms.dll' is the main target library that contains a set of everyday Windows forms, such as About Box, Error Handler, Splash Form, and my own custom Windows base form for all my own Windows forms with many new abilities and beauties. You are free to use the 'ArdeshirV.Forms.dll' library in your code with different kinds of licenses without any problem because I published this library with the LGPL license that allows you to use this library in all kinds of projects with varied licenses.
-
-### Example
-The 'Test.ArdeshirV.Forms.zip' file contains three files: 'ArdeshirV.Forms.dll', 'ArdeshirV.Tools.QrCode.dll', and 'TestForms.exe'. The 'TestForms.exe' is a simple application that showcases the power of the 'ArdeshirV.Forms.dll' library and all the abilities of that library. This app is just for testing the library, and it only works alongside the 'ArdeshirV.Forms.dll' library:
-
-<img src="https://raw.githubusercontent.com/ArdeshirV/ArdeshirV.Forms/master/Images/FormAboutTestFormCopyright.png" alt="ArdeshirV.Forms.FormAbout">
-
-I hope you use "ArdeshirV.Forms" in your project to create fantastic Windows Forms applications. You can access its repository on Github [here](https://github.com/ArdeshirV/ArdeshirV.Forms).
-
-#### Copyright&copy; 2002-2023 [ArdeshirV](mailto:ArdeshirV@protonmail.com), Licensed under LGPL
