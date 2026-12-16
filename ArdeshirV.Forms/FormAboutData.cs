@@ -332,21 +332,38 @@ namespace ArdeshirV.Forms
 		//-------------------------------------------------------------------------------
 		private void AddDefaults()
 		{
-			AssemblyAttributeAccessors aaa = new AssemblyAttributeAccessors(this);
-			_donations.Add(aaa.AssemblyProduct, DefaultDonationList.Items);
-			
-			_copyrights.Add(aaa.AssemblyProduct, new Copyright(this, Resources.ArdeshirV_Forms_Logo));
-			_licenses.Add(aaa.AssemblyProduct, new License("LGPLv3+", Resources.LGPL_LICENSE, Resources.LGPLv3));
-			_credits.Add(aaa.AssemblyProduct, new Credit[] { DefaultCreditList.GetItem("ArdeshirV.Forms") });
-			
-			aaa = new AssemblyAttributeAccessors(QR.QrCode.Ecc.High);
-			_copyrights.Add(aaa.AssemblyProduct, new Copyright(QR.QrCode.Ecc.High, QR.Res.Logo));
-			_licenses.Add(aaa.AssemblyProduct, new License("MIT", QR.Res.License, QR.Res.LicenseLogo));
-			_credits.Add(aaa.AssemblyProduct, new Credit[] {
-			             	DefaultCreditList.GetItem("ArdeshirV.Tools.QrCode"),
-			             	DefaultCreditList.GetItem("Manuel Bleichenbacher"),
-			             	DefaultCreditList.GetItem("Nayuki Project")
-			});
+			AssemblyAttributeAccessors formsInfo = new AssemblyAttributeAccessors(this);
+			string formsProduct = string.IsNullOrEmpty(formsInfo.AssemblyProduct)
+				? "ArdeshirV.Forms"
+				: formsInfo.AssemblyProduct;
+
+			if(!_donations.ContainsKey(formsProduct))
+				_donations.Add(formsProduct, DefaultDonationList.Items);
+			if(!_copyrights.ContainsKey(formsProduct))
+				_copyrights.Add(formsProduct, new Copyright(this, Resources.ArdeshirV_Forms_Logo));
+			if(!_licenses.ContainsKey(formsProduct))
+				_licenses.Add(formsProduct, new License("LGPLv3+", Resources.LGPL_LICENSE, Resources.LGPLv3));
+			if(!_credits.ContainsKey(formsProduct))
+				_credits.Add(formsProduct, new Credit[] { DefaultCreditList.GetItem("ArdeshirV.Forms") });
+
+			const string qrProduct = "ArdeshirV.Tools.QrCode";
+			AssemblyAttributeAccessors qrInfo = new AssemblyAttributeAccessors(typeof(QR.QrCode).Assembly);
+			if(!_copyrights.ContainsKey(qrProduct))
+				_copyrights.Add(qrProduct, new Copyright(
+					qrProduct,
+					qrInfo.AssemblyVersion,
+					qrInfo.AssemblyCompany,
+					qrInfo.AssemblyCopyright,
+					qrInfo.AssemblyDescription,
+					QR.Res.Logo));
+			if(!_licenses.ContainsKey(qrProduct))
+				_licenses.Add(qrProduct, new License("MIT", QR.Res.License, QR.Res.LicenseLogo));
+			if(!_credits.ContainsKey(qrProduct))
+				_credits.Add(qrProduct, new Credit[] {
+					DefaultCreditList.GetItem("ArdeshirV.Tools.QrCode"),
+					DefaultCreditList.GetItem("Manuel Bleichenbacher"),
+					DefaultCreditList.GetItem("Nayuki Project")
+				});
 		}
 	}
 	//-----------------------------------------------------------------------------------

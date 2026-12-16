@@ -136,7 +136,8 @@ namespace ArdeshirV.Forms
 			form.funcIsValidInput += IsValid;
 			if(formSize != Size.Empty)
 				form.Size = formSize;
-			DialogResult result = form.ShowDialog(windowParent);
+			DialogResult result = (windowParent == null)?
+				form.ShowDialog(): form.ShowDialog(windowParent);
 			Value = (result == DialogResult.OK)? form.stringResult: string.Empty;
 			return result;
 		}

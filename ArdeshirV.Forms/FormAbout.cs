@@ -520,14 +520,14 @@ namespace ArdeshirV.Forms
         	g.SmoothingMode = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
         	g.DrawImage(QrCode, 0, 0, pbWidth, pbHeight);
         	g.FillEllipse(brush, x1, y1, hDiv5, hDiv5);  // Draw white shadow
-        	g.DrawImage(d.Logo, x1, y1, hDiv5, hDiv5);
-        	//	Image img = GlobalResouces.CurrencyLogos.GetItem("Nano");//
-        	//	g.DrawImage(img, x1, y1, hDiv5, hDiv5);  // Code test
+        if(d.Logo != null)
+            g.DrawImage(d.Logo, x1, y1, hDiv5, hDiv5);
         	pb.SuspendLayout();
         	pb.Image = canvas;
         	pb.ResumeLayout();
-        	QrCode.Dispose();
-        	brush.Dispose();
+        g.Dispose();
+        QrCode.Dispose();
+        brush.Dispose();
         	// canvas.Save(GetDonationFileName(d) + ".png", ImageFormat.Png);
         }
         //-------------------------------------------------------------------------------

@@ -12,7 +12,7 @@
     <NoWarn>$(NoWarn);1591;8981</NoWarn>
 
     <PackageId>ArdeshirV.Forms</PackageId>
-    <Version>5.0.0</Version>
+    <Version>5.0.1</Version>
     <Authors>ArdeshirV</Authors>
     <Company>ArdeshirV</Company>
     <AssemblyTitle>ArdeshirV.Forms</AssemblyTitle>

@@ -342,3 +342,6 @@ healthchecksdb
 ./Test\ ArdeshirV.Forms/obj/*
 ./ArdeshirV.Forms/obj/*
 ./ArdeshirV.Toos.QrCode/obj/*
+
+# Release output
+dist/
