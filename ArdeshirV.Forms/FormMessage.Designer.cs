@@ -2,7 +2,7 @@
 
 // ArdeshirV.Forms Project
 // FormMessage.Designer.cs : Provides a Cutomized MessageBox
-// Copyright© 2002-2020 ArdeshirV@protonmail.com, Licensed under LGPLv3+
+// Copyright© 2002-2026 ArdeshirV, Licensed under LGPL
 
 using System;
 using System.Drawing;

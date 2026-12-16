@@ -13,7 +13,7 @@
     <Product>ArdeshirV.Applications.TestForms</Product>
     <Company>ArdeshirV</Company>
     <Description>This is a test app that demonstrates how to use ArdeshirV.Forms</Description>
-    <Copyright>Copyright © 2002-2026 ArdeshirV@protonmail.com, Licensed under GPLv3+</Copyright>
+    <Copyright>Copyright© 2002-2026 ArdeshirV, Licensed under LGPL</Copyright>
     <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
     <ApplicationIcon>Resources\1399 - flower plant.ico</ApplicationIcon>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>

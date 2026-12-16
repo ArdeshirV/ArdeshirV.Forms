@@ -2,7 +2,7 @@
 
 // ArdeshirV.TestForms Project
 // Program.cs: Entry Point
-// Copyright© 2002-2020 ArdeshirV@protonmail.com, Licensed under GPLv3+
+// Copyright© 2002-2026 ArdeshirV, Licensed under LGPL
 
 using System;
 using System.Windows.Forms;
@@ -22,7 +22,7 @@ namespace ArdeshirV.Applications.TestForms
         	const string stringMessage = @"
     ArdeshirV.TestForms v2.0 - Shows how to use 'ArdeshirV.Forms' library
     You can find the latest update here: https://ardeshirv.github.io/ArdeshirV.Forms
-    Copyright (C) 2002-2021 ArdeshirV@protonmail.com
+    Copyright© 2002-2026 ArdeshirV, Licensed under LGPL
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by

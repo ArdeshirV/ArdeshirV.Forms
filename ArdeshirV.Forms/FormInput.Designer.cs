@@ -2,7 +2,7 @@
 
 // ArdeshirV.Forms Project
 // FormInput.Designer.cs : Provides a Cutomized InputBox
-// Copyright© 2002-2020 ArdeshirV@protonmail.com, Licensed under LGPLv3+
+// Copyright© 2002-2026 ArdeshirV, Licensed under LGPL
 
 using System;
 using System.Drawing;

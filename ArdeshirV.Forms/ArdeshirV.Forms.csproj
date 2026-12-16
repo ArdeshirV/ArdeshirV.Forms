@@ -17,7 +17,7 @@
     <Company>ArdeshirV</Company>
     <AssemblyTitle>ArdeshirV.Forms</AssemblyTitle>
     <Product>ArdeshirV.Forms</Product>
-    <Copyright>Copyright © 2002-2026 ArdeshirV@protonmail.com, Licensed under LGPLv3+</Copyright>
+    <Copyright>Copyright© 2002-2026 ArdeshirV, Licensed under LGPL</Copyright>
     <Description>Everyday Windows Forms components: gradient-fading FormBase, About box, error handler, input box, message box, splash screen and image combo box.</Description>
     <PackageLicenseExpression>LGPL-3.0-or-later</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/ArdeshirV/ArdeshirV.Forms</PackageProjectUrl>

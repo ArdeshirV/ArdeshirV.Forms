@@ -1,7 +1,7 @@
 #region Header
 
 // Form Error Handler.cs : Provides Forn Error Handler
-// Copyright© 2002-2020 ArdeshirV@protonmail.com, Licensed under LGPLv3+
+// CopyrightÂ© 2002-2026 ArdeshirV, Licensed under LGPL
 
 using System;
 using System.Drawing;

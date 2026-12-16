@@ -2,7 +2,7 @@
 
 // File: AssemblyAttributeAccessors.cs
 // Provides access to assembly attributes.
-// Copyright© 2002-2020 ArdeshirV@protonmail.com, Licensed under LGPLv3+
+// CopyrightÂ© 2002-2026 ArdeshirV, Licensed under LGPL
 
 using System.IO;
 using System.Reflection;

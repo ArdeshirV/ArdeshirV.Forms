@@ -1,6 +1,6 @@
 ﻿#region Header
 
-// Copyright© 2002-2020 ArdeshirV@protonmail.com, Licensed under GPLv3+
+// Copyright© 2002-2026 ArdeshirV, Licensed under LGPL
 using System;
 using System.Drawing;
 using ArdeshirV.Forms;

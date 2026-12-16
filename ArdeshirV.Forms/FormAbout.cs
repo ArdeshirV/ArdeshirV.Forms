@@ -1,7 +1,7 @@
 #region Header
 
 // FormAbout.cs : Provides Advanced Form About Box
-// Copyright© 2002-2021 ArdeshirV@protonmail.com, Licensed under LGPLv3+
+// CopyrightÂ© 2002-2026 ArdeshirV, Licensed under LGPL
 
 using System;
 using System.IO;
