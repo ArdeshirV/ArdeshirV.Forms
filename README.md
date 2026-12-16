@@ -564,7 +564,16 @@ dotnet nuget push ./artifacts/ArdeshirV.Forms.5.0.2.nupkg \
   --source https://api.nuget.org/v3/index.json
 ```
 
-A GitHub Actions workflow is included at `.github/workflows/publish.yml`. Pushing a tag such as `v5.0.2` and configuring the `NUGET_API_KEY` repository secret restores, builds, tests, packs and publishes the package automatically.
+A GitHub Actions workflow is included at `.github/workflows/publish.yml`. Pushing a tag such as `v5.0.2` restores, builds, tests, packs and publishes the package to GitHub Packages automatically. If the `NUGET_API_KEY` repository secret is configured, it also publishes to NuGet.org.
+
+Install from GitHub Packages:
+
+```bash
+dotnet nuget add source "https://nuget.pkg.github.com/ArdeshirV/index.json" \
+  --name github --username YOUR_GITHUB_USERNAME \
+  --password YOUR_GITHUB_TOKEN --store-password-in-clear-text
+dotnet package add ArdeshirV.Forms
+```
 
 Run the demo application on Windows:
 

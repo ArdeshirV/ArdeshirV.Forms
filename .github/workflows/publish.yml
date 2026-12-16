@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  packages: write
 
 jobs:
   publish:
@@ -35,13 +36,20 @@ jobs:
       - name: Pack
         run: dotnet pack ArdeshirV.Forms/ArdeshirV.Forms.csproj -c Release --no-build -o artifacts
 
-      - name: Push to NuGet
+      - name: Push to GitHub Packages
+        run: |
+          dotnet nuget push artifacts/*.nupkg \
+            --api-key "${{ secrets.GITHUB_TOKEN }}" \
+            --source "https://nuget.pkg.github.com/ArdeshirV/index.json" \
+            --skip-duplicate
+
+      - name: Push to NuGet.org
         env:
           NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
         run: |
           if [ -z "$NUGET_API_KEY" ]; then
-            echo "NUGET_API_KEY secret is not configured; package was built but not published."
-            exit 1
+            echo "NUGET_API_KEY secret is not configured; skipping NuGet.org publication."
+            exit 0
           fi
           dotnet nuget push artifacts/*.nupkg \
             --api-key "$NUGET_API_KEY" \
