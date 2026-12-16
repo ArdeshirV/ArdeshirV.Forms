@@ -215,7 +215,7 @@ namespace ArdeshirV.Forms
 					buttonOne.DialogResult = DialogResult.Retry;
 					buttonThree.Visible = true;
 					buttonThree.Text = "&Cancel";
-					buttonThree.DialogResult = DialogResult.Retry;
+					buttonThree.DialogResult = DialogResult.Cancel;
 					buttonTwo.Visible = false;
 					AcceptButton = buttonOne;
 					CancelButton = buttonThree;

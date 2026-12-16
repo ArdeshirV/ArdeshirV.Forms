@@ -238,6 +238,7 @@ namespace ArdeshirV.Forms
                 OpacityChanger = form.OpacityChanger;
                 MoveFormWithMouse = form.MoveFormWithMouse;
                 BackgroundGradientMode = form.BackgroundGradientMode;
+                BackgroundInactiveGradientMode = form.BackgroundInactiveGradientMode;
                 BackgroundGradientColor = form.BackgroundGradientColor;
                 BackgoundEndGradientColor = form.BackgoundEndGradientColor;
                 BackgoundStartGradientColor = form.BackgoundStartGradientColor;
@@ -358,7 +359,8 @@ namespace ArdeshirV.Forms
                 		m_clrStart, m_clrEnd, m_lgmBackgroundActiveMode);
                 else
                     l_brsGradient = new LinearGradientBrush(ClientRectangle,
-                		m_clrStartInactive, m_clrEndInactive, m_lgmBackgroundActiveMode);
+                        m_clrStartInactive, m_clrEndInactive,
+                        m_lgmInactiveBackgroundActiveMode);
 
                 try {
                     e.Graphics.FillRectangle(l_brsGradient, ClientRectangle);
@@ -386,10 +388,10 @@ namespace ArdeshirV.Forms
         {
         	return c is Label || c is LinkLabel || c is TabPage || c is TabControl ||
 				c is Panel || c is PictureBox || c is ProgressBar || c is GroupBox ||
-				c is FlowLayoutPanel || c is TableLayoutPanel || 
+				c is FlowLayoutPanel || c is TableLayoutPanel ||
         		c is ToolStripContainer || c is ToolStripContentPanel ||
-        		c is RadioButton || c is CheckedListBox || 
-        		c is CheckBox || c is TableLayoutPanel;
+                c is RadioButton || c is CheckedListBox ||
+                c is CheckBox;
         }
         //-------------------------------------------------------------------------------
         public void AddSpecialMouseEvent(Control ctlDest)

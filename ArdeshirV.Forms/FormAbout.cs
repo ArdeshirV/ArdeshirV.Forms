@@ -11,7 +11,7 @@ using System.Diagnostics;
 using System.Windows.Forms;
 using System.ComponentModel;
 using System.Drawing.Imaging;
-using qr=ArdeshirV.Tools.QrCode;
+using QR = ArdeshirV.Tools.QrCode;
 
 #endregion
 //---------------------------------------------------------------------------------------
@@ -177,7 +177,7 @@ namespace ArdeshirV.Forms
 			if(this.BackgroundGradientColor) {
 	        	Color c1, c2;
 	
-	        	if(!boolFormIsActive) {
+                if(boolFormIsActive) {
 	        		c2 = BackgoundEndGradientColor;
 	        		c1 = BackgoundStartGradientColor;
 	        	} else {
@@ -533,7 +533,7 @@ namespace ArdeshirV.Forms
         //-------------------------------------------------------------------------------
 		private Image GetQRCodeImage(string Data)
 		{
-			return qr.QrCode.EncodeText(Data, qr.QrCode.Ecc.High).ToBitmap(5, 1);
+			return QR.QrCode.EncodeText(Data, QR.QrCode.Ecc.High).ToBitmap(5, 1);
 		}
 		//-------------------------------------------------------------------------------
 		private string GetDonationFileName(Donation d)
@@ -646,7 +646,7 @@ namespace ArdeshirV.Forms
         //-------------------------------------------------------------------------------
         protected override void OnShown(EventArgs e)
         {
-			UpdateTabControlBackColor(false);
+			UpdateTabControlBackColor(IsActivated);
         	base.OnShown(e);
         }
         //-------------------------------------------------------------------------------
