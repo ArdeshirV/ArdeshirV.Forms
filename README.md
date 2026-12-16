@@ -42,7 +42,7 @@ Install-Package ArdeshirV.Forms
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="ArdeshirV.Forms" Version="5.0.1" />
+  <PackageReference Include="ArdeshirV.Forms" Version="5.0.2" />
 </ItemGroup>
 ```
 
@@ -559,12 +559,12 @@ dotnet pack ArdeshirV.Forms/ArdeshirV.Forms.csproj -c Release -o ./artifacts
 Publish to NuGet:
 
 ```bash
-dotnet nuget push ./artifacts/ArdeshirV.Forms.5.0.1.nupkg \
+dotnet nuget push ./artifacts/ArdeshirV.Forms.5.0.2.nupkg \
   --api-key <NUGET_API_KEY> \
   --source https://api.nuget.org/v3/index.json
 ```
 
-A GitHub Actions workflow is included at `.github/workflows/publish.yml`. Pushing a tag such as `v5.0.1` and configuring the `NUGET_API_KEY` repository secret restores, builds, tests, packs and publishes the package automatically.
+A GitHub Actions workflow is included at `.github/workflows/publish.yml`. Pushing a tag such as `v5.0.2` and configuring the `NUGET_API_KEY` repository secret restores, builds, tests, packs and publishes the package automatically.
 
 Run the demo application on Windows:
 
