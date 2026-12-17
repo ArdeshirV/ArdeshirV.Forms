@@ -550,36 +550,6 @@ dotnet build ArdeshirV.Forms.sln -c Release
 dotnet test Tests/Tests.csproj -c Release
 ```
 
-Create the NuGet package:
-
-```bash
-dotnet pack ArdeshirV.Forms/ArdeshirV.Forms.csproj -c Release -o ./artifacts
-```
-
-Publish to NuGet:
-
-```bash
-dotnet nuget push ./artifacts/ArdeshirV.Forms.5.0.2.nupkg \
-  --api-key <NUGET_API_KEY> \
-  --source https://api.nuget.org/v3/index.json
-```
-
-A GitHub Actions workflow is included at `.github/workflows/build.yml`. Pushing a tag such as `v5.0.2` restores, builds, tests, packs and publishes the package to GitHub Packages and NuGet.org using NuGet trusted publishing (`NuGet/login@v1`, `production` environment).
-
-Install from GitHub Packages:
-
-```bash
-dotnet nuget add source "https://nuget.pkg.github.com/ArdeshirV/index.json" \
-  --name github --username YOUR_GITHUB_USERNAME \
-  --password YOUR_GITHUB_TOKEN --store-password-in-clear-text
-dotnet package add ArdeshirV.Forms
-```
-
-Run the demo application on Windows:
-
-```powershell
-dotnet run --project "Test ArdeshirV.Forms/TestForms.csproj"
-```
 
 ## 📄 License
 
