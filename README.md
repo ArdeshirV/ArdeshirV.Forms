@@ -564,7 +564,7 @@ dotnet nuget push ./artifacts/ArdeshirV.Forms.5.0.2.nupkg \
   --source https://api.nuget.org/v3/index.json
 ```
 
-A GitHub Actions workflow is included at `.github/workflows/publish.yml`. Pushing a tag such as `v5.0.2` restores, builds, tests, packs and publishes the package to GitHub Packages automatically. If the `NUGET_API_KEY` repository secret is configured, it also publishes to NuGet.org.
+A GitHub Actions workflow is included at `.github/workflows/build.yml`. Pushing a tag such as `v5.0.2` restores, builds, tests, packs and publishes the package to GitHub Packages and NuGet.org using NuGet trusted publishing (`NuGet/login@v1`, `production` environment).
 
 Install from GitHub Packages:
 
