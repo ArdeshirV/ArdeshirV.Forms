@@ -1,4 +1,4 @@
-name: Publish NuGet
+name: Build and Publish NuGet
 
 on:
   push:
@@ -9,16 +9,16 @@ on:
 permissions:
   contents: read
   packages: write
+  id-token: write
 
 jobs:
   publish:
     runs-on: ubuntu-latest
+    environment: production
     steps:
       - uses: actions/checkout@v4
         with:
           submodules: recursive
-
-      # QrCode sources are compiled into ArdeshirV.Forms.
 
       - uses: actions/setup-dotnet@v4
         with:
@@ -43,15 +43,15 @@ jobs:
             --source "https://nuget.pkg.github.com/ArdeshirV/index.json" \
             --skip-duplicate
 
+      - name: NuGet Login
+        id: nuget-login
+        uses: NuGet/login@v1
+        with:
+          user: ArdeshirV
+
       - name: Push to NuGet.org
-        env:
-          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
         run: |
-          if [ -z "$NUGET_API_KEY" ]; then
-            echo "NUGET_API_KEY secret is not configured; skipping NuGet.org publication."
-            exit 0
-          fi
           dotnet nuget push artifacts/*.nupkg \
-            --api-key "$NUGET_API_KEY" \
+            --api-key "${{ steps.nuget-login.outputs.NUGET_API_KEY }}" \
             --source https://api.nuget.org/v3/index.json \
             --skip-duplicate
